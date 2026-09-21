@@ -132,7 +132,7 @@ connected.
 
 ## Step 4 - Install workflow skills
 
-DefiLlama provides 10 workflow skills that teach your agent structured
+DefiLlama provides 11 workflow skills that teach your agent structured
 analysis patterns. They turn raw tool access into guided research workflows.
 
 **Automatically install the skills by running:**
@@ -153,6 +153,7 @@ Available workflow skills:
 | `defi-data` | Core reference — maps any DeFi question to the right tool and params |
 | `defi-market-overview` | Full market snapshot: TVL, categories, chains, events, stablecoins, ETFs |
 | `protocol-deep-dive` | Complete protocol report: TVL, fees, yields, income, users, token |
+| `protocol-growth-quality` | Growth composition: capital, activity, revenue, incentives, and evidence limits |
 | `token-research` | Token analysis: price, unlocks, DeFi deposits, yield opportunities |
 | `chain-ecosystem` | Blockchain overview: TVL, top protocols, bridges, stablecoins, users |
 | `market-analysis` | Screening and comparison: valuation ratios, growth, cross-entity |
