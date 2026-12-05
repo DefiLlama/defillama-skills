@@ -2,7 +2,7 @@
 name: defillama-setup
 description: >
   Install and configure the DefiLlama MCP server for DeFi analytics.
-  Provides 28 tools for TVL, token prices, yields, protocol metrics,
+  Provides 29 tools for TVL, token prices, yields, protocol metrics,
   stablecoins, bridges, ETFs, hacks, raises, and more. Supports OAuth
   login with your DefiLlama account. Use when the user wants to set up
   DefiLlama MCP, connect to DeFi data, or install DeFi analytics tools.
@@ -12,7 +12,7 @@ author: defillama
 
 # DefiLlama MCP Server Setup
 
-Connect your AI agent to DefiLlama's DeFi analytics database with 23
+Connect your AI agent to DefiLlama's DeFi analytics database with 29
 tools covering TVL, yields, token prices, protocol metrics, stablecoins,
 bridges, ETFs, hacks, fundraises, treasuries, and more.
 
@@ -161,33 +161,38 @@ Available workflow skills:
 | `flows-and-events` | Capital flows: bridges, ETFs, stablecoins, hacks, raises, OI |
 | `institutional-crypto` | Institutional exposure: corporate holdings, ETF flows, mNAV ratios |
 
-## Available Tools (24)
+## Available Tools (29)
 
 | Tool | Description |
 |------|-------------|
 | `resolve_entity` | Fuzzy-match protocol, chain, or token names to exact slugs |
 | `get_market_totals` | Global DeFi TVL, DEX volume, derivatives volume |
-| `get_protocol_metrics` | Protocol TVL, fees, revenue, mcap, ratios, trends |
+| `get_protocol_metrics` | Protocol TVL, fees, revenue, mcap, ratios, trends, forks, fee splits |
 | `get_protocol_info` | Protocol metadata, URLs, audit info, tags |
 | `get_chain_metrics` | Chain TVL, gas fees, revenue, DEX volume |
 | `get_chain_info` | Chain metadata, type, L2 parent |
 | `get_category_metrics` | Category rankings by TVL, fees, protocol count |
 | `list_categories` | List all valid categories |
-| `get_token_prices` | Token price, mcap, volume, ATH |
-| `get_token_tvl` | Token deposits across DeFi protocols |
+| `get_token_prices` | Token price, mcap, volume, ATH, price on a date, contract address lookup, LST rates |
+| `get_token_tvl` | Token deposits across DeFi protocols, bridged assets per chain, protocol inflows |
 | `get_token_unlocks` | Vesting schedules and upcoming unlocks |
 | `get_yield_pools` | Pool APY, TVL, lending/borrowing rates |
-| `get_stablecoin_supply` | Stablecoin issuance by chain |
+| `get_stablecoin_supply` | Stablecoin issuance and transfer volume by chain |
 | `get_bridge_flows` | Bridge volume and net flows by chain |
 | `get_etf_flows` | Bitcoin and Ethereum ETF inflows/outflows |
 | `get_dat_holdings` | Institutional crypto holdings and mNAV |
-| `get_events` | Hacks, fundraises, protocol events |
+| `get_events` | Hacks, fundraises, protocol events, DAO governance |
 | `get_oracle_metrics` | Oracle TVS and protocol coverage |
 | `get_cex_volumes` | Centralized exchange trading volume |
 | `get_open_interest` | Derivatives open interest |
 | `get_treasury` | Protocol treasury holdings |
 | `get_user_activity` | Daily active users and transactions |
 | `get_income_statement` | Protocol revenue breakdown |
+| `get_liquidations` | Liquidation history and liquidation price levels |
+| `get_perp_markets` | Per-market funding rates, OI, volume, depth, fees |
+| `get_equities` | Stock prices, financial statements, earnings, filings, tokenized stocks |
+| `get_pre_ipo` | Private company valuations, funding rounds, pre-IPO perps |
+| `get_rwa` | Tokenized real-world assets by asset, issuer, category, chain |
 | `get_my_usage` | Check remaining API credits |
 
 ## Troubleshooting
