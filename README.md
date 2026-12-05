@@ -100,6 +100,7 @@ npx skills add DefiLlama/defillama-skills --yes
 | **defi-data** | Core reference — maps any DeFi question to the right tool and params |
 | **defi-market-overview** | Full market snapshot: TVL, categories, chains, events, stablecoins, ETFs |
 | **protocol-deep-dive** | Complete protocol report: TVL, fees, yields, income, users, token |
+| **protocol-growth-quality** | Growth composition: capital, activity, revenue, incentives, and evidence limits |
 | **token-research** | Token analysis: price, unlocks, DeFi deposits, yield opportunities |
 | **chain-ecosystem** | Blockchain overview: TVL, top protocols, bridges, stablecoins, users |
 | **market-analysis** | Screening and comparison: valuation ratios, growth, cross-entity |
